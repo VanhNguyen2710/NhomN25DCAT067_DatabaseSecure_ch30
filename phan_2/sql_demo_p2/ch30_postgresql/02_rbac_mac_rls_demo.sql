@@ -7,7 +7,6 @@
 --
 -- Chạy SAU 00_setup.sql:  psql -U postgres -d secdemo -f 02_rbac_mac_rls_demo.sql
 -- Muốn chạy lại từ đầu: chạy lại 00_setup.sql trước.
--- Các lỗi "permission denied" / "violates row-level security policy" là CỐ Ý.
 -- =====================================================================
 
 \set ON_ERROR_STOP off
