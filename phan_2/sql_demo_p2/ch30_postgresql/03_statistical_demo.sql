@@ -46,7 +46,7 @@ CREATE FUNCTION stat_v3_noise(p_sex char(1), p_degree text, p_city text, p_state
 LANGUAGE plpgsql VOLATILE SECURITY DEFINER AS $$
 BEGIN
   SELECT * INTO so_nguoi, tong, trung_binh FROM stat_v2(p_sex, p_degree, p_city, p_state);
-  tong       := round(tong * (0.95 + random() * 0.10)::numeric, -2);
+  tong       := round(tong * (0.95 + random() * 0.10), -2);
   trung_binh := round(tong / so_nguoi, -2);
 END $$;
 
