@@ -1,5 +1,4 @@
 -- Phần 1: Thiết kế và truy vấn CSDL quản lý dự án trên SQL Server
--- Script tạo lại database QLDA_P1. Chỉ chạy trong môi trường thực hành.
 
 USE master;
 GO
