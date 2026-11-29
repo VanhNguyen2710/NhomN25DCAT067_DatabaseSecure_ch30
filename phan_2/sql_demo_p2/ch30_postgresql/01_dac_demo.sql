@@ -4,9 +4,6 @@
 -- thu hồi dây chuyền / dùng VIEW để giới hạn quyền / quyền UPDATE theo cột.
 --
 -- Chạy:  psql -U postgres -d secdemo -f 01_dac_demo.sql
--- Khi demo trực tiếp: nên chạy TỪNG BƯỚC trong psql/pgAdmin để giải thích.
--- Script KHÔNG dừng khi gặp lỗi: các lỗi "permission denied" là CỐ Ý,
--- chúng chính là thứ cần cho người nghe thấy.
 --
 -- Mẹo: SET ROLE x  = "đóng vai" user x (superuser được phép làm vậy)
 --      RESET ROLE  = quay về postgres
